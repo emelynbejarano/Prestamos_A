@@ -1,2 +1,2 @@
-# Prestamos_A
+# Prestamos
 GUI de gestion de prestamos sin sucursal fisica 
